@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration | Infuspark</title>
+
+  <link rel="stylesheet" href="Student.css">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  
+
+  <div class="container mt-5 mb-5">
+    <div class="row justify-content-center">
+      <div class="col-md-7">
+        <div class="card student-panel-content">
+          <div class="card-body">
+            <h3 class="mb-4">Student Registration Form</h3>
+            <form id="registrationForm">
+              <div class="form-group">
+                <label for="studentFirstName">First Name</label>
+                <input type="text" class="form-control" id="studentFirstName" placeholder="Enter your first name" required>
+              </div>
+              <div class="form-group">
+                <label for="studentLastName">Last Name</label>
+                <input type="text" class="form-control" id="studentLastName" placeholder="Enter your last name" required>
+              </div>
+              <div class="form-group">
+                <label for="studentAddress">Address</label>
+                <textarea class="form-control" id="studentAddress" rows="2" placeholder="Enter your address" required></textarea>
+              </div>
+              <div class="form-group">
+                <label for="studentPhone">Phone Number</label>
+                <input type="tel" class="form-control" id="studentPhone" placeholder="Enter your phone number" required>
+              </div>
+              <div class="form-group">
+                <label for="studentEmail">Email</label>
+                <input type="email" class="form-control" id="studentEmail" placeholder="Enter your email" required>
+              </div>
+              <div class="form-group">
+                <label for="studentPassword">Password</label>
+                <input type="password" class="form-control" id="studentPassword" placeholder="Enter your password" required>
+              </div>
+              <div class="form-group">
+                <label for="studentCourse">Course Interested In</label>
+                <select class="form-control" id="studentCourse" required>
+                  <option value="">Select a course</option>
+                  <option>Python Full-stack Developer</option>
+                  <option>Java Full-stack Developer</option>
+                  <option>Azure Databricks</option>
+                  <option>AWS</option>
+                  <option>Data Engineering</option>
+                  <option>Google Cloud Platform</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">Register</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+
+   <script src="Student.js"></script>
+</body>
+</html>

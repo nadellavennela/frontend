@@ -1,0 +1,71 @@
+/* Body - top-aligned, no background color */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 40px 0; /* Space from the top */
+  background: none;
+}
+
+/* Container and Card Styling */
+.container {
+  max-width: 600px;
+  margin: 0 auto; /* center horizontally */
+}
+
+.card {
+  background-color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+.card h3 {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Form Controls */
+.form-control {
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 16px;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #6e8efb;
+  border: none;
+  padding: 10px 20px;
+  font-weight: 500;
+  font-size: 16px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #576fda;
+}
+
+.btn-success {
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+/* Message Box */
+#forgotPasswordMessage {
+  font-weight: 500;
+  color: green;
+}
+
+/* OTP Section Animation */
+#otpPasswordSection {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
